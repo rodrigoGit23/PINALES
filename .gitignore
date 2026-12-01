@@ -11,3 +11,6 @@ node_modules/
 # Archivos del sistema Windows
 Thumbs.db
 Desktop.ini
+
+# Notas que no queremos controlar
+notas.txt
