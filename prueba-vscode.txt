@@ -1,0 +1,2 @@
+Prueba de Git desde Visual Studio Code.
+Este archivo sirve para demostrar un commit desde la interfaz gráfica.
